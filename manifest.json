@@ -1,0 +1,21 @@
+{
+  "short_name": "MoneyClock",
+  "name": "MoneyClock: The Wage Companion",
+  "icons": [
+    {
+      "src": "https://ui-avatars.com/api/?name=M+C&background=FFD768&color=1e293b&size=192&length=2&font-size=0.33&rounded=true",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://ui-avatars.com/api/?name=M+C&background=FFD768&color=1e293b&size=512&length=2&font-size=0.33&rounded=true",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#FFFDF6",
+  "background_color": "#FFFDF6",
+  "orientation": "portrait"
+}
